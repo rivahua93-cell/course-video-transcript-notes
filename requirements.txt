@@ -1,0 +1,6 @@
+faster-whisper
+python-docx
+Pillow
+imageio-ffmpeg
+opencc-python-reimplemented
+av

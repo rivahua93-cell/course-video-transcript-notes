@@ -1,0 +1,4 @@
+interface:
+  display_name: "Course Video Transcript Notes"
+  short_description: "Course video notes with screenshots."
+  default_prompt: "Use $course-video-transcript-notes to turn this MP4 course video into organized transcript notes with screenshots."
